@@ -1,0 +1,10 @@
+# Rendered videos stay local. enhance.py creates its scratch directory here too.
+/output/
+/cuda-cache/
+
+__pycache__/
+*.py[cod]
+
+# Temporary scratch directories created next to the output file.
+.enhance-*/
+.restore-*/
